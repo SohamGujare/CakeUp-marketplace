@@ -1,0 +1,265 @@
+.order-tracking-container {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 20px;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.order-tracking-header {
+  text-align: center;
+  margin-bottom: 30px;
+  position: relative;
+}
+
+.order-tracking-header h1 {
+  color: #333;
+  margin-bottom: 10px;
+}
+
+.order-tracking-header p {
+  color: #666;
+}
+
+.tracking-content {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+}
+
+.tracking-status {
+  text-align: center;
+  background: white;
+  border-radius: 8px;
+  padding: 20px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.tracking-status h2 {
+  margin-top: 0;
+  color: #333;
+}
+
+.tracking-timeline {
+  background: white;
+  border-radius: 8px;
+  padding: 20px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.tracking-timeline h3 {
+  margin-top: 0;
+  color: #333;
+  border-bottom: 1px solid #eee;
+  padding-bottom: 10px;
+}
+
+.timeline {
+  margin-top: 20px;
+}
+
+.timeline-step {
+  display: flex;
+  margin-bottom: 25px;
+  position: relative;
+}
+
+.timeline-step:last-child {
+  margin-bottom: 0;
+}
+
+.timeline-step::before {
+  content: '';
+  position: absolute;
+  left: 19px;
+  top: 40px;
+  bottom: -25px;
+  width: 2px;
+  background: #ddd;
+}
+
+.timeline-step:last-child::before {
+  display: none;
+}
+
+.timeline-step.completed::before {
+  background: #4caf50;
+}
+
+.timeline-marker {
+  margin-right: 20px;
+  position: relative;
+  z-index: 2;
+}
+
+.timeline-icon {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: #f5f5f5;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+}
+
+.timeline-step.completed .timeline-icon {
+  background: #4caf50;
+  color: white;
+}
+
+.timeline-step.current .timeline-icon {
+  background: #2196f3;
+  color: white;
+  animation: pulse 1.5s infinite;
+}
+
+@keyframes pulse {
+  0% { box-shadow: 0 0 0 0 rgba(33, 150, 243, 0.4); }
+  70% { box-shadow: 0 0 0 10px rgba(33, 150, 243, 0); }
+  100% { box-shadow: 0 0 0 0 rgba(33, 150, 243, 0); }
+}
+
+.timeline-content {
+  flex-grow: 1;
+}
+
+.timeline-content h4 {
+  margin: 0 0 5px 0;
+  color: #333;
+}
+
+.timeline-content p {
+  margin: 0 0 5px 0;
+  color: #666;
+}
+
+.timeline-date {
+  font-size: 0.8rem;
+  color: #888;
+}
+
+.timeline-step.completed .timeline-content h4,
+.timeline-step.current .timeline-content h4 {
+  color: #333;
+}
+
+.tracking-details {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+.shipping-info, .order-summary {
+  background: white;
+  border-radius: 8px;
+  padding: 20px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.shipping-info h3, .order-summary h3 {
+  margin-top: 0;
+  color: #333;
+  border-bottom: 1px solid #eee;
+  padding-bottom: 10px;
+}
+
+.shipping-info p {
+  margin: 8px 0;
+}
+
+.summary-item {
+  display: flex;
+  justify-content: space-between;
+  margin: 10px 0;
+}
+
+.summary-item.total {
+  font-weight: bold;
+  border-top: 1px solid #eee;
+  padding-top: 10px;
+  margin-top: 10px;
+}
+
+.tracking-help {
+  background: white;
+  border-radius: 8px;
+  padding: 20px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  text-align: center;
+}
+
+.tracking-help h3 {
+  margin-top: 0;
+  color: #333;
+}
+
+.support-button {
+  padding: 10px 20px;
+  background: #e91e63;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 1rem;
+  margin-top: 15px;
+}
+
+.support-button:hover {
+  background: #d81b60;
+}
+
+.loading, .error-state {
+  text-align: center;
+  padding: 40px 20px;
+}
+
+.loading-spinner {
+  width: 50px;
+  height: 50px;
+  border: 4px solid #f3f3f3;
+  border-top: 4px solid #e91e63;
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+  margin: 0 auto 20px;
+}
+
+@keyframes spin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+.error-icon {
+  font-size: 3rem;
+  margin-bottom: 15px;
+}
+
+.error-state h2 {
+  color: #d32f2f;
+  margin-bottom: 15px;
+}
+
+.error-state p {
+  color: #666;
+  margin-bottom: 20px;
+}
+
+@media (max-width: 768px) {
+  .tracking-details {
+    grid-template-columns: 1fr;
+  }
+  
+  .timeline-step {
+    flex-direction: column;
+  }
+  
+  .timeline-marker {
+    margin-right: 0;
+    margin-bottom: 10px;
+  }
+  
+  .timeline-step::before {
+    left: 19px;
+    top: 40px;
+    bottom: -25px;
+  }
+}
