@@ -263,21 +263,6 @@ const CakeDetail = () => {
               <FaShare /> Share
             </button>
           </div>
-
-          <div className="delivery-info">
-            <h3>Delivery Information</h3>
-            <p>Free delivery for orders above ₹499. Same-day delivery available in select areas.</p>
-            <div className="delivery-options">
-              <div className="delivery-option">
-                <span className="option-title">Standard Delivery</span>
-                <span className="option-details">Tomorrow • Free</span>
-              </div>
-              <div className="delivery-option">
-                <span className="option-title">Express Delivery</span>
-                <span className="option-details">Today • ₹99</span>
-              </div>
-            </div>
-          </div>
         </div>
       </div>
 
